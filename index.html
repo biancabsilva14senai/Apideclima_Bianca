@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API de previsão do tempo:</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Buscar Clima</h1>
+        <form id="climaForm">
+            <div>
+                <label for="cidade">Digite a Cidade:</label>
+                <input type="text" id="cidade" placeholder="EX: São Paulo">
+            </div>
+            <div>
+                <label for="pais">País:</label>
+                <input type="text" id="pais" placeholder="EX:BR/Brasil">   
+            </div>
+            <div>
+                <label for="temperatura">Temperatura:</label>
+                <input type="text" id="temperatura">
+            </div>
+            <div>
+                <label for="sensacao">Sensação Térmica:</label>
+                <input type="text" id="sensacao">
+            </div>
+            <div>
+                <label for="umidade">Umidade:</label>
+                <input type="text" id="umidade">
+            </div>
+            <div>
+                <label for="descricao">Condição do Clima:</label>
+                <input type="text" id="descricao">
+            </div>
+
+            <div id="resultado"></div>
+            <div id="botoes">
+                <button type="submit" id="btnpesquisar">Buscar</button>
+                <button type="button" id="btnlimpar">Limpar</button>
+            </div>
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
